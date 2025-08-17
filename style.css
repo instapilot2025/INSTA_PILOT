@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  background-size: 300% 300%;
+  animation: gradientShift 8s ease infinite;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo + Brand */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand .logo {
+  height: 65px;
+  width: 65px;
+  border-radius: 70%;
+}
+
+nav h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  color: #ffd700;
+}
+
+section {
+  padding: 60px 20px; /* reduced padding */
+  text-align: center;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+p {
+  max-width: 700px;
+  margin: 0 auto 15px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Tight spacing between About and Services */
+#about {
+  margin-bottom: 20px;
+}
+#services {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+/* Image style */
+#services img {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 12px;
+  margin-top: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 35px;
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: all 0.4s ease;
+  background-size: 300% 300%;
+  animation: gradientShift 6s ease infinite;
+}
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(221, 42, 123, 0.7);
+}
+
+footer {
+  background: #111;
+  color: #bbb;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+footer p {
+  margin: 8px 0;
+}
+
+@keyframes gradientShift {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
